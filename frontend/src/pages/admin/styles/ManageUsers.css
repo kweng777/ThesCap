@@ -1,0 +1,190 @@
+.manage-users-container {
+  padding: 20px;
+  background: #f8fafc;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1e3a8a;
+}
+
+.table-section {
+  margin-bottom: 40px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.user-table th,
+.user-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: middle;
+}
+
+.user-table th {
+  background: #bfdbfe; /* light blue header */
+  color: #1e3a8a;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.user-table td {
+  font-size: 14px;
+  color: #1f2937;
+}
+
+.user-table tr:hover {
+  background: #f1f5f9;
+}
+
+.user-table th.sortable {
+  cursor: pointer;
+}
+
+.user-table th.sortable:hover {
+  background: #93c5fd;
+}
+
+.sort-arrow {
+  font-size: 12px;
+}
+
+.fullname-cell {
+  display: flex;
+  align-items: center;
+}
+
+.fullname-badge {
+  background-color: #dbeafe;
+  border-radius: 9999px; /* oblong shape */
+  padding: 6px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 160px;
+  box-shadow: inset 0 0 2px rgba(0, 0, 0, 0.05);
+}
+
+.profile-pic {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.profile-placeholder {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #93c5fd;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.fullname-btn {
+  background: none;
+  border: none;
+  color: #1e3a8a;
+  cursor: pointer;
+  font-weight: 500;
+  text-align: left;
+  font-size: 14px;
+}
+
+.fullname-btn:hover {
+  text-decoration: underline;
+}
+
+.password-box {
+  width: 140px;
+  padding: 4px 6px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  background: #f9fafb;
+  color: #111827;
+}
+
+.password-cell {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+.icon-btn:hover {
+  transform: scale(1.2);
+}
+
+.edit-icon i {
+  color: #fbbf24;
+}
+
+.delete-icon i {
+  color: #ef4444;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+/* Adjust password box for Faculty only */
+.table-section:nth-of-type(2) .password-box {
+  width: 180px;   
+  font-size: 15px;
+}
+
+/* Action Modal Styles */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  backdrop-filter: blur(4px);
+}
+
+.modal-content-action {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+  position: relative;
+}

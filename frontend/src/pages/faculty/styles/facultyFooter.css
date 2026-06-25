@@ -1,0 +1,29 @@
+/* ==================== Faculty Footer ==================== */
+.faculty-footer {
+  width: calc(100% - 250px); /* leave space for sidebar (default width 250px) */
+  margin-left: 250px;        /* push away from sidebar */
+  padding: 5px 20px;         /* thin footer */
+  background: #003366;       /* Dark blue background */
+  color: white;
+  text-align: center;
+  position: fixed;           /* stays at bottom */
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.1);
+  transition: all 0.3s ease; /* smooth collapse */
+  font-size: 0.9rem;         /* slightly smaller text */
+}
+
+.faculty-footer.collapsed {
+  width: calc(100% - 70px); /* when sidebar collapsed */
+  margin-left: 70px;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px; /* smaller gap between elements */
+}

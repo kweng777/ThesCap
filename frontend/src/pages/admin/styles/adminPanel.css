@@ -1,0 +1,280 @@
+/* --- ADMIN PANEL LAYOUT --- */
+.admin-panel-container {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    background: #f9fafb; /* light gray bg for content */
+  }
+  
+  /* Wrapper for content (everything except sidebar) */
+  .admin-content-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: visible;
+  }
+  
+  /* HEADER */
+  .admin-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #1e3a8a;
+  }
+  
+  /* MAIN CONTENT */
+  .admin-main {
+    flex: 1;
+    padding: 1.5rem;
+    overflow-y: auto;
+    font-family: Arial, sans-serif;
+    transition: margin-left 0.3s ease;
+  }
+  
+  .admin-main.collapsed {
+    margin-left: 70px; /* adjust if sidebar is collapsed */
+  }
+  
+  /* FOOTER */
+  .admin-footer {
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    padding: 0.8rem 1.5rem;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+    color: #1e3a8a;
+  }
+  
+  /* DASHBOARD CARDS AND LAYOUT */
+  .dashboard-header {
+    margin-bottom: 1.5rem;
+  }
+  
+  .dashboard-header h2 {
+    font-size: 1.4rem;
+    color: #1e3a8a;
+    margin-bottom: 0.3rem;
+  }
+  
+  .dashboard-header p {
+    color: #4b5563;
+    font-size: 0.95rem;
+  }
+  
+  .search-bar {
+    margin-top: 0.8rem;
+    padding: 0.6rem 1rem;
+    width: 100%;
+    max-width: 350px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    outline: none;
+  }
+  
+  .search-bar:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px #93c5fd;
+  }
+  
+  /* Grid layout inside dashboard */
+  .dashboard-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+  }
+  
+  /* Course cards */
+  .card-grid {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .course-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 1rem;
+    flex: 1;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+  }
+  
+  .course-card:hover {
+    transform: translateY(-4px);
+  }
+  
+  .course-card h4 {
+    font-size: 1rem;
+    margin: 0.5rem 0;
+    color: #1e3a8a;
+  }
+  
+  .course-card p {
+    color: #6b7280;
+    font-size: 0.9rem;
+  }
+  
+  /* Charts row */
+  .charts-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .chart-card {
+    background: #ffffff;
+    flex: 1;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  }
+  
+  .chart-card h3 {
+    font-size: 1rem;
+    color: #1e3a8a;
+    margin-bottom: 0.8rem;
+  }
+  
+  .chart-placeholder {
+    height: 200px;
+    background: #f3f4f6;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9ca3af;
+  }
+  
+  /* Leaderboard */
+  .leaderboard-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    margin-bottom: 1.5rem;
+  }
+  
+  .leaderboard-card h3 {
+    color: #1e3a8a;
+    margin-bottom: 0.8rem;
+  }
+  
+  .leaderboard-card table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+  
+  .leaderboard-card th,
+  .leaderboard-card td {
+    text-align: left;
+    padding: 0.6rem;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  
+  .leaderboard-card th {
+    background: #f9fafb;
+    color: #1e3a8a;
+    font-weight: 600;
+  }
+  
+  .leaderboard-card td {
+    color: #374151;
+  }
+  
+  /* Right sidebar (profile + todo) */
+  .dashboard-right {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .profile-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  }
+  
+  .profile-avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 0.8rem;
+  }
+  
+  .profile-card h4 {
+    color: #1e3a8a;
+    margin-bottom: 0.3rem;
+  }
+  
+  .role {
+    color: #6b7280;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+  }
+  
+  .calendar {
+    background: #f9fafb;
+    padding: 0.8rem;
+    border-radius: 6px;
+  }
+  
+  .calendar h5 {
+    color: #1e3a8a;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .calendar-placeholder {
+    height: 120px;
+    background: #f3f4f6;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9ca3af;
+  }
+  
+  .todo-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  }
+  
+  .todo-card h3 {
+    color: #1e3a8a;
+    margin-bottom: 0.8rem;
+  }
+  
+  .todo-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .todo-card li {
+    padding: 0.5rem 0;
+    font-size: 0.9rem;
+    color: #374151;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .todo-card li.done {
+    color: #10b981;
+    font-weight: 500;
+  }
+  

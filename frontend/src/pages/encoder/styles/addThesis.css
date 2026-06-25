@@ -1,0 +1,72 @@
+.form-container {
+  max-width: 1000px;
+  margin: 20px auto;       
+  padding: 30px;
+  background: #ffffff;
+  border: 2px solid #3498db; 
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  overflow-y: auto;        
+  overflow-x: hidden;      /* remove horizontal scroll */
+  box-sizing: border-box;
+}
+
+.form-container h2 {
+  margin-bottom: 25px;
+  text-align: center;
+  font-size: 28px;
+  color: #2c3e50;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-height: 70vh;        
+  overflow-y: auto;
+  overflow-x: hidden;      /* remove horizontal scroll */
+  padding-right: 10px;     
+}
+
+.form-container input,
+.form-container textarea,
+.form-container select {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  width: 100%;
+  transition: border 0.2s;
+  box-sizing: border-box;  /* prevent overflow */
+}
+
+.form-container input:focus,
+.form-container textarea:focus,
+.form-container select:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+.form-container textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.form-container button {
+  padding: 12px 30px;      
+  border: none;
+  border-radius: 25px;
+  background: #3498db;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+  align-self: center;        
+}
+
+.form-container button:hover {
+  background: #2980b9;
+}

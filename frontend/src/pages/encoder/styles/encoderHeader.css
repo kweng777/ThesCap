@@ -1,0 +1,501 @@
+/* === Encoder Header === */
+.encoder-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #cce0ff;
+  color: #0f1a3f;
+  padding: 1rem 2rem;
+  position: fixed;
+  top: 0;
+  left: 250px;
+  right: 0;
+  z-index: 1000;
+  height: 100px;
+  transition: left 0.3s ease;
+}
+
+.encoder-header.collapsed {
+  left: 73px;
+}
+
+/* Left side (Hello text) */
+.header-left .greeting-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #0f1a3f;
+}
+
+/* Right side (icons + profile) */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.icon-container {
+  position: relative;
+}
+
+.icon {
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #0f1a3f;
+}
+
+.badge {
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  background: #ff4757;
+  color: #fff;
+  border-radius: 50%;
+  padding: 0.2rem 0.4rem;
+  font-size: 0.7rem;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.profile-img {
+  width: 40x;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.initial-profile {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #6681ca;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.profile-name {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #0f1a3f;
+}
+
+/* Profile Panel Overlay */
+.profile-panel-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+/* Add-account form for profile panel */
+.add-account-form {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  border: 1px solid #e5e7eb;
+  width: 800px;
+  max-width: 95%;
+  max-height: 100vh;
+  overflow-y: auto;
+  position: relative;
+}
+
+/* Pill-shaped inputs */
+.add-account-form input[type="text"],
+.add-account-form input[type="password"],
+.add-account-form select {
+  border-radius: 50px;
+  padding: 0.8rem 1rem;
+  border: 1px solid #d0d7de;
+  outline: none;
+  margin-top: 5px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.add-account-form input[type="text"]:focus,
+.add-account-form input[type="password"]:focus,
+.add-account-form select:focus {
+  border-color: #004080;
+  background-color: #ffffff;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #ff4757;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* Three Column Layout */
+.form-three-column {
+  display: flex;
+  gap: 30px;
+  flex-wrap: nowrap;
+}
+
+.form-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-column label {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Profile Column */
+.profile-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.profile-pic-placeholder {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+  color: #6b7280;
+  font-weight: 600;
+  overflow: hidden;
+}
+
+.profile-pic-placeholder img {
+  max-width: 70%;
+  max-height: 70%;
+  object-fit: contain;
+}
+
+.profile-column input {
+  display: block;
+  width: 100%;
+  max-width: 150px;
+  margin-top: 5px;
+  border-radius: 50px;
+  text-align: center;
+}
+
+/* Buttons at center bottom */
+.create-btn-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.create-btn {
+  background: #007bff;
+  color: white;
+  padding: 10px 30px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+  width: 150px;
+}
+
+/* Change Password Section */
+.change-password-section {
+  margin-top: 30px;
+  padding-top: 30px;
+  border-top: 2px solid #e0e0e0;
+}
+
+.change-password-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.change-password-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0f1a3f;
+}
+
+.change-password-toggle-btn {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.change-password-toggle-btn:hover {
+  background: #5a6268;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.change-password-form {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.password-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.password-input-group label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #0f1a3f;
+  margin-top: 0;
+}
+
+.password-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-input {
+  padding: 12px 45px 12px 15px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  background: white;
+  width: 100%;
+}
+
+.password-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.password-toggle-btn {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #6c757d;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.3s ease;
+}
+
+.password-toggle-btn:hover {
+  color: #007bff;
+}
+
+.password-toggle-btn:focus {
+  outline: none;
+}
+
+.password-submit-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.update-password-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  min-width: 150px;
+}
+
+.update-password-btn:hover {
+  background: #218838;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+/* ============================================
+   RESPONSIVE BREAKPOINTS - Encoder Header
+   ============================================ */
+
+/* Desktop to Tablet */
+@media (max-width: 1024px) {
+  .encoder-header {
+    left: 70px;
+    height: 80px;
+    padding: 0.75rem 1.5rem;
+  }
+  
+  .header-left .greeting-text {
+    font-size: 1rem;
+  }
+  
+  .header-right {
+    gap: 1rem;
+  }
+}
+
+/* Tablet Portrait */
+@media (max-width: 768px) {
+  .encoder-header {
+    left: 0;
+    height: 60px;
+    padding: 0.5rem 1rem;
+    justify-content: space-between;
+  }
+  
+  .encoder-header.collapsed {
+    left: 0;
+  }
+  
+  .header-left .greeting-text {
+    font-size: 0.9rem;
+  }
+  
+  .header-right {
+    gap: 0.75rem;
+  }
+  
+  .icon {
+    font-size: 1.25rem;
+  }
+  
+  .profile-img,
+  .initial-profile {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .add-account-form {
+    width: 95%;
+    padding: 1.5rem;
+    max-height: 90vh;
+  }
+  
+  .form-three-column {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .profile-column {
+    order: -1;
+    margin-bottom: 1rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .encoder-header {
+    height: 55px;
+    padding: 0.5rem 0.75rem;
+  }
+  
+  .header-left .greeting-text {
+    font-size: 0.85rem;
+    max-width: 150px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .header-right {
+    gap: 0.5rem;
+  }
+  
+  .icon {
+    font-size: 1.1rem;
+  }
+  
+  .badge {
+    padding: 0.15rem 0.3rem;
+    font-size: 0.6rem;
+  }
+  
+  .profile-img,
+  .initial-profile {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .add-account-form {
+    padding: 1rem;
+  }
+  
+  .profile-pic-placeholder {
+    width: 90px;
+    height: 90px;
+  }
+  
+  .close-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 1rem;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 320px) {
+  .encoder-header {
+    height: 50px;
+  }
+  
+  .header-left .greeting-text {
+    font-size: 0.8rem;
+    max-width: 120px;
+  }
+  
+  .icon {
+    font-size: 1rem;
+  }
+  
+  .profile-img,
+  .initial-profile {
+    width: 28px;
+    height: 28px;
+  }
+}
+

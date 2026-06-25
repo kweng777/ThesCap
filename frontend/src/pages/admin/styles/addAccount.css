@@ -1,0 +1,526 @@
+/* ---------- Card ----------
+   White card with shadow for both role selection & form */
+   .add-account-form,
+   .role-card {
+     background: white;
+     padding: 2.5rem;
+     border-radius: 16px;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+     border: 1px solid #e5e7eb;
+   }
+   
+   /* Form width */
+   .add-account-form {
+     width: 500px;
+     margin-top: 100px;
+   }
+   
+   /* Role selection card width */
+   .role-card {
+     width: 380px;
+   }
+   
+   /* ---------- Headings ---------- */
+   .add-account-form h2 {
+     text-align: center;
+     font-weight: bold;
+     color: #1f2937;
+     margin-bottom: 1.8rem;
+   }
+   
+   .add-account-form h2 {
+     font-size: 1.6rem;
+   }
+   
+   .role-title {
+     font-size: 1.5rem;
+     margin-bottom: 2rem;
+   }
+   
+   /* ---------- Form Groups ---------- */
+   .form-group {
+     display: flex;
+     align-items: center;
+     margin-bottom: 1rem;
+     gap: 12px;
+   }
+   
+   .form-group label {
+     width: 120px;
+     font-size: 0.95rem;
+     font-weight: 600;
+     color: #374151;
+     text-align: right;
+   }
+   
+   .form-group input,
+   .form-group select {
+     flex: 1;
+     padding: 10px 14px;
+     border: 1px solid #d1d5db;
+     border-radius: 10px;
+     font-size: 0.95rem;
+     outline: none;
+     transition: all 0.2s ease;
+   }
+   
+   .form-group input:focus,
+   .form-group select:focus {
+     border-color: #3b82f6;
+     box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+   }
+   
+   /* Horizontal layout for Full Name + Role */
+   .form-group.fullname-role {
+     display: flex;
+     gap: 12px;
+     align-items: center;
+   }
+   
+   .form-group.fullname-role input[name="fullname"] {
+     flex: 0.7;  /* Full Name takes 70% */
+     max-width: 100px;
+   }
+   
+   .form-group.fullname-role input[readonly] {
+     flex: 0.3;  /* Role takes 30% */
+     max-width: 1200px;
+   }
+   
+   /* Input with button (UserID / Password) */
+   .with-button {
+     display: flex;
+     align-items: center;
+     gap: 10px;
+   }
+   
+   .with-button input {
+     flex: 1;
+   }
+   
+   /* Generate Buttons */
+   .with-button button {
+     background: #2563eb;
+     color: white;
+     padding: 10px 14px;
+     font-size: 0.85rem;
+     border: none;
+     border-radius: 10px;
+     cursor: pointer;
+     transition: all 0.25s ease;
+     white-space: nowrap;
+   }
+   
+   .with-button button:hover {
+     background: #1d4ed8;
+     transform: scale(1.05);
+   }
+   
+   /* ---------- Main Buttons ---------- */
+   .create-btn {
+     background: blue;
+     color: white;
+     width: 50%;
+     padding: 14px;
+     font-size: 1rem;
+     margin: 1rem auto 0 auto;
+     border-radius: 10px;
+     font-weight: 500;
+     cursor: pointer;
+     transition: all 0.25s ease;
+     border: none;
+   }
+   
+   .create-btn:hover {
+     background: #15803d;
+     transform: scale(1.02);
+   }
+   
+   .back-btn {
+     margin-top: 1rem;
+     width: 100%;
+     padding: 12px;
+     background: #f3f4f6;
+     color: #374151;
+     font-size: 0.9rem;
+     border-radius: 10px;
+     font-weight: 500;
+     cursor: pointer;
+     border: none;
+     transition: all 0.25s ease;
+   }
+   
+   .back-btn:hover {
+     background: #e5e7eb;
+   }
+   
+   /* ---------- Role Selection Buttons ---------- */
+   .role-buttons {
+     display: flex;
+     flex-direction: column;
+     gap: 1.2rem;
+   }
+   
+   .role-btn {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 14px 24px;
+     border-radius: 12px;
+     font-weight: 500;
+     font-size: 1rem;
+     color: white;
+     cursor: pointer;
+     border: none;
+     transition: all 0.2s ease;
+   }
+   
+   /* Role Colors */
+   .encoder {
+     background-color: #8b5cf6;
+   }
+   
+   .admin {
+     background-color: #ef4444;
+   }
+   
+   .encoder:hover {
+     background-color: #7c3aed;
+     transform: scale(1.05);
+   }
+   
+   .admin:hover {
+     background-color: #dc2626;
+     transform: scale(1.05);
+   }
+   
+   /* Number Circle */
+   .role-number {
+     background: white;
+     color: inherit;
+     font-weight: bold;
+     border-radius: 50%;
+     width: 28px;
+     height: 28px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+   }
+   
+   /* ---------- Container ---------- */
+   .add-account-container {
+     display: flex;
+     justify-content: space-between; 
+     align-items: flex-start;
+     min-height: 100vh;
+     padding: 20px;
+     background: linear-gradient(to bottom right, #dbeafe, #ffffff, #bfdbfe);
+     gap: 60px;
+   }
+   
+   /* ---------- Form ---------- */
+   .add-account-form {
+     width: 600px;
+     background: white;
+     padding: 2.5rem;
+     border-radius: 16px;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+     border: 1px solid #e5e7eb;
+     margin-left: 90px;
+   }
+   
+   /* ---------- Right-side containers ---------- */
+   .role-container {
+     display: flex;
+     flex-direction: column;
+     gap: 30px;
+     flex: 1;
+     margin-top: 10px;
+   }
+   
+   .role-card {
+     background: white;
+     padding: 1.5rem;
+     border-radius: 16px;
+     box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+     border: 1px solid #e5e7eb;
+     height: 300px;       
+     overflow-y: auto;    
+   }
+   
+   .role-title {
+     text-align: center;
+     font-size: 1.4rem;
+     font-weight: bold;
+     margin-bottom: 1rem;
+   }
+   
+   /* ---------- Lists ---------- */
+   .role-card ul {
+     list-style: none;
+     padding-left: 0;
+   }
+   
+   .role-card li {
+     background-color: #f9fafb;       
+     border: 1px solid #e5e7eb;      
+     padding: 12px 16px;              
+     border-radius: 10px;             
+     margin-bottom: 10px;             
+     font-size: 0.95rem;
+     display: flex;
+     flex-direction: column;
+     gap: 4px;                        
+     box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+     transition: transform 0.2s ease, box-shadow 0.2s ease;
+   }
+   
+   .role-card li:hover {
+     transform: translateY(-2px);
+     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+   }
+   
+   .role-card li span {
+     font-weight: 600;
+     color: #111827;
+   }
+   
+   .role-card li .password {
+     font-family: monospace;
+     color: #2563eb;
+   }
+   .form-row {
+    display: flex;
+    gap: 40px; /* horizontal gap between left & right columns */
+  }
+  
+  .form-column {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  
+  .form-column.left label,
+  .form-column.right label {
+    margin-top: 10px;
+  }
+  
+  .with-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  
+  .with-button input {
+    flex: 1;
+  }
+  .with-button button {
+    background: #2563eb;
+    color: white;
+    padding: 10px 14px;
+    font-size: 0.85rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+  }
+  
+  .with-button button:hover {
+    background: #1d4ed8;
+    transform: scale(1.05);
+  }
+  .with-two-inputs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  
+  .with-two-inputs input {
+    flex: 1;
+  }
+
+  
+.form-column .with-button button {
+  margin-top: 20px;  
+  align-self: flex-start; 
+  margin-left: 10px;
+}
+
+.form-column .encoder-password {
+  margin-top: 20px; 
+}
+
+  
+
+  
+  /* Center the Create Account button */
+  .create-btn-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    width: 100%;
+  }
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(5px);
+    background-color: rgba(0,0,0,0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .modal-content {
+    position: relative;
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  }
+  
+  .close-btn {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-bottom: 10px;
+
+  }
+  .modal-header {
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  /* Adjust gap between Last Name and Program */
+.lastname-program-row {
+  display: flex;
+  gap: 20px; /* smaller horizontal gap */
+  align-items: flex-end;
+}
+.form-three-column {
+  display: flex;
+  gap: 30px;
+}
+
+.form-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-column label {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.profile-column {
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.profile-pic-placeholder {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+  color: #6b7280;
+  font-weight: 600;
+  overflow: hidden; /* ensures image doesn't spill out */
+}
+/* Center Role label and shrink input width */
+.profile-column label {
+  text-align: center;
+  width: 100%;
+  margin-top: 10px;
+}
+.profile-pic-placeholder img {
+  max-width: 70%;   /* image scales down */
+  max-height: 70%;  /* keeps it centered inside */
+  object-fit: contain; 
+}
+
+.profile-column input[name="role"] {
+  width: 150px; /* adjust as needed */
+  text-align: center;
+  margin-top: 5px;
+}
+
+/* Ensure all form-column inputs have consistent pill-shape styling */
+.form-column input[type="text"],
+.form-column input[type="email"],
+.form-column input[type="password"] {
+  width: 100%;
+  padding: 12px 20px;
+  border: 1px solid #d1d5db;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s ease;
+  background-color: #fff;
+  box-sizing: border-box;
+  margin-top: 5px;
+}
+
+.form-column input[type="text"]:focus,
+.form-column input[type="email"]:focus,
+.form-column input[type="password"]:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+
+/* Ensure email input matches firstname input exactly with pill shape */
+.form-column input[name="email"] {
+  width: 100%;
+  height: auto;
+  padding: 12px 20px;
+  font-size: 0.95rem;
+  border: 1px solid #d1d5db;
+  border-radius: 50px;
+  background-color: #fff;
+}
+
+/* Pill shape for select dropdowns too */
+.form-column select {
+  width: 100%;
+  padding: 12px 20px;
+  border: 1px solid #d1d5db;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s ease;
+  background-color: #fff;
+  box-sizing: border-box;
+  margin-top: 5px;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23475569' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  padding-right: 40px;
+}
+
+.form-column select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+

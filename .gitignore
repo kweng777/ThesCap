@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# builds
+dist/
+build/
+out/
+.next/
+
+# env files
+.env
+.env.*
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# logs
+*.log
+
+# system
+.DS_Store
+
+# heavy ML / data files (IMPORTANT)
+backend/faiss_index.bin
+backend/faiss_metadata.pkl
+
+# uploads (VERY IMPORTANT - THIS IS YOUR MAIN ISSUE)
+backend/uploads/

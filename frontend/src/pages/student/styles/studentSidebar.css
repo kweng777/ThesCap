@@ -1,0 +1,445 @@
+/* === Student Sidebar (Font matched with Admin Sidebar) === */
+.student-sidebar {
+  width: 250px;
+  background-color: #e3ecff;
+  height: 100vh;
+  position: fixed;
+  left: 7;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.3s ease;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+  padding: 20px 0;
+  overflow: hidden;
+
+  /* 🧩 Match Admin Sidebar font */
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  color: #1e3a8a;
+  font-size: 1.1rem;
+}
+
+/* Collapse */
+.student-sidebar.collapsed {
+  width: 80px;
+}
+
+/* LOGO SECTION */
+.sidebar-logo {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+  margin-top: 30px;
+  padding-left: 20px;
+}
+
+.logo-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 12px;
+  transition: margin 0.3s ease;
+}
+
+.logo-text {
+  position: absolute;
+  color: #1e3a8a;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-align: center;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.student-sidebar.collapsed .logo-text {
+  display: none;
+}
+
+.student-sidebar.collapsed .logo-img {
+  width: 45px;
+  height: 45px;
+}
+
+/* === Logo adjustment on collapse === */
+.student-sidebar .sidebar-brand {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 20px;
+  transition: all 0.3s ease;
+}
+
+.student-sidebar .brand-logo {
+  width: 60px;
+  height: 60px;
+  transition: all 0.3s ease;
+}
+
+.student-sidebar.collapsed .sidebar-brand {
+  justify-content: center;
+  padding-left: 0;
+}
+
+.student-sidebar.collapsed .brand-logo {
+  width: 45px;
+  height: 45px;
+  transform: translateX(5px); 
+}
+
+.student-sidebar .brand-text {
+  margin-left: 10px;
+  transition: opacity 0.3s ease;
+}
+
+.student-sidebar.collapsed .brand-text {
+  opacity: 0;
+  pointer-events: none;
+}
+
+
+
+/* Navigation */
+.student-sidebar-nav {
+  flex: 1;
+  margin-top: 20px;
+}
+
+.student-sidebar-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.student-sidebar-nav li {
+  margin: 6px 0;
+}
+
+.student-sidebar-nav button {
+  width: 100%;
+  background: none;
+  border: none;
+  color: #1e3a8a;
+  font-size: 1.3rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  padding: 1.1rem 1.5rem;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+  font-family: Arial, sans-serif;
+}
+
+.student-sidebar-nav button i {
+  font-size: 24px;
+  margin-right: 15px;
+}
+
+.student-sidebar-nav button span {
+  font-size: 1.3rem;
+}
+
+.student-sidebar-nav li.active button,
+.student-sidebar-nav button:hover {
+  background-color: #bfdbfe;
+  color: #1e3a8a;
+}
+
+.student-sidebar-nav button .caret {
+  margin-left: auto;
+  font-size: 1.1rem;
+  transition: transform 0.2s ease;
+}
+
+.student-sidebar-nav li.has-children.open button .caret {
+  transform: rotate(90deg);
+}
+
+/* Submenu and Settings items */
+.settings-dropdown {
+  list-style: none;
+  padding-left: 35px;
+  margin-top: 5px;
+}
+
+.submenu {
+  margin-left: 1.5rem;
+  margin-top: 0.3rem;
+}
+
+.submenu li button {
+  font-size: 1.3rem;
+  padding: 1.1rem 1.5rem;
+}
+
+.submenu li button i {
+  font-size: 24px;
+  margin-right: 15px;
+}
+
+.submenu li button span {
+  font-size: 1.3rem;
+}
+
+.settings-item,
+.logout-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #1e3a8a;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  font-size: 1.3rem;
+  padding: 1.1rem 1.5rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.settings-item i,
+.logout-item i {
+  font-size: 24px;
+  margin-right: 15px;
+}
+
+.settings-item:hover,
+.logout-item:hover {
+  color: #00102a;
+}
+
+/* Dark Mode Styles */
+.dark-mode {
+  background-color: #121212;
+  color: #fff;
+}
+
+.dark-mode .student-sidebar {
+  background-color: #1e1e1e;
+}
+
+.dark-mode .student-sidebar-nav button {
+  color: #fff;
+}
+
+.dark-mode .student-sidebar-nav button:hover {
+  background-color: #2a2a2a;
+}
+
+.dark-mode .settings-item,
+.dark-mode .logout-item {
+  color: #ddd;
+}
+
+/* Logout Modal */
+.logout-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.logout-modal {
+  background: #ffffff;
+  padding: 40px 50px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  width: 420px;
+  animation: fadeIn 0.3s ease;
+}
+
+.logout-modal h3 {
+  color: #1a3d7c;
+  margin-bottom: 25px;
+  font-size: 22px;
+  font-weight: 700;
+  font-family: Arial, sans-serif;
+}
+
+.logout-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.logout-confirm {
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.logout-confirm:hover {
+  background-color: #e04345;
+  transform: scale(1.05);
+}
+
+.logout-cancel {
+  background-color: #e3ecff;
+  color: #1a3d7c;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.logout-cancel:hover {
+  background-color: #d0dfff;
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ============================================
+   RESPONSIVE BREAKPOINTS - Student Sidebar
+   ============================================ */
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  .student-sidebar {
+    width: 80px;
+  }
+  
+  .student-sidebar .brand-text,
+  .student-sidebar-nav button span,
+  .settings-item span,
+  .logout-item span {
+    display: none;
+  }
+  
+  .student-sidebar-nav button {
+    justify-content: center;
+    padding: 1rem;
+  }
+  
+  .student-sidebar-nav button i {
+    margin-right: 0;
+    font-size: 22px;
+  }
+  
+  .settings-item,
+  .logout-item {
+    justify-content: center;
+    padding: 1rem;
+  }
+  
+  .settings-item i,
+  .logout-item i {
+    margin-right: 0;
+  }
+  
+  .sidebar-logo {
+    justify-content: center;
+    padding-left: 0;
+  }
+  
+  .logo-img {
+    margin-right: 0;
+  }
+  
+  .submenu {
+    margin-left: 0;
+  }
+  
+  .submenu li button {
+    justify-content: center;
+  }
+}
+
+/* Mobile (768px and below) - Hide sidebar by default */
+@media (max-width: 768px) {
+  .student-sidebar {
+    position: fixed;
+    left: -100%;
+    width: 250px;
+    transition: left 0.3s ease;
+    z-index: 1100;
+  }
+  
+  .student-sidebar.mobile-open {
+    left: 0;
+  }
+  
+  .student-sidebar .brand-text,
+  .student-sidebar-nav button span,
+  .settings-item span,
+  .logout-item span {
+    display: inline;
+  }
+  
+  .student-sidebar-nav button {
+    justify-content: flex-start;
+    padding: 1rem 1.5rem;
+  }
+  
+  .student-sidebar-nav button i {
+    margin-right: 15px;
+  }
+  
+  .settings-item,
+  .logout-item {
+    justify-content: space-between;
+    padding: 1.1rem 1.5rem;
+  }
+  
+  .settings-item i,
+  .logout-item i {
+    margin-right: 15px;
+  }
+  
+  .logout-modal {
+    width: 90%;
+    max-width: 350px;
+    padding: 30px 25px;
+  }
+  
+  .logout-modal h3 {
+    font-size: 18px;
+  }
+  
+  .logout-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .logout-confirm,
+  .logout-cancel {
+    width: 100%;
+    padding: 12px 20px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .student-sidebar {
+    width: 100%;
+  }
+  
+  .logout-modal {
+    width: 95%;
+    padding: 25px 20px;
+  }
+}
